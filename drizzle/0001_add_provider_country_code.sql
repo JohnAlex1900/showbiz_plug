@@ -1,0 +1,1 @@
+ALTER TABLE "providers" ADD COLUMN "countryCode" text DEFAULT 'KE' NOT NULL;

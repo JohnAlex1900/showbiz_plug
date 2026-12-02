@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796054365163,
+      "tag": "0000_deep_nico_minoru",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796133261906,
+      "tag": "0001_add_provider_country_code",
+      "breakpoints": true
+    }
+  ]
+}
